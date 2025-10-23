@@ -111,7 +111,7 @@ const Scraper = () => {
 
     setLoading(true);
     try {
-      const response = await fetch("https://backend-scraper.vercel.app/scrape", {
+      const response = await fetch("https://backend-scrap.vercel.app", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ urls }),
